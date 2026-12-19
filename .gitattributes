@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.woff2 binary
+assets/three.min.js -text
+rtl/dice3_counts.v -text
+rtl/dice3_counts.aag -text
+rtl/verify.py -text
+rtl/synth.ys -text
+rtl/counts.csv -text
