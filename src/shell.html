@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101416"><title>灵镜 · 智能眼镜体验台</title><style>/*STYLES*/</style></head>
+<body><svg style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="mjico" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="19" rx="3"/><circle cx="12" cy="11" r="4.4"/><circle cx="12" cy="11" r="1.2"/></symbol>
+<symbol id="bjico" viewBox="0 0 24 24"><rect x="3" y="5" width="12" height="16" rx="2.2"/><path d="M9 10l2.3 3L9 16l-2.3-3L9 10ZM11 4l8-1.5q2 0 2 2L22 15q0 2-2 2l-3 .5"/></symbol>
+<symbol id="die" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="8" cy="8" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="16" cy="16" r="1"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-9v14m5-17v20m5-15v10m4-7v4"/></symbol>
+<symbol id="backstep" viewBox="0 0 24 24"><path d="M6 3v6h6M6 9a8 8 0 1 1 0 7M14 9v5h-4"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M20 12V4H4v17h9M8 9h8m-8 4h3m3 4 3 3 6-7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4l12 8-12 8z"/></symbol>
+<symbol id="glass" viewBox="0 0 24 24"><path d="M1 11l2-6m20 6l-2-6M1 11q5-2 9 0l-1 6q-7 4-8-6Zm22 0q-5-2-9 0l1 6q7 4 8-6Zm-13 1q2-2 4 0"/></symbol>
+<symbol id="scan" viewBox="0 0 24 24"><path d="M9 3H4v5m16 0V3h-5M4 16v5h5m6 0h5v-5M2 12h20"/></symbol>
+<symbol id="cam" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 1-2"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.8"/><path d="M12 8v5l3 2M9 1h6"/></symbol>
+<symbol id="script" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h12"/></symbol>
+<symbol id="ai" viewBox="0 0 24 24"><path d="M10 3Q9 11 2 12q7 1 8 9 1-8 8-9-7-1-8-9Zm9-2v6m-3-3h6m-3 12v6m-3-3h6"/></symbol>
+<symbol id="shaker" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 15-5l3 3m0-6v6h-6M21 14a9 9 0 0 1-15 5l-3-3m0 6v-6h6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></symbol>
+<symbol id="pitchico" viewBox="0 0 24 24"><path d="M3 3h18M5 3v13h14V3M8 12l3-4 3 2 2-3M12 16v3m-5 2 5-2 5 2"/></symbol>
+</defs></svg>
+<header><div class="brand"><svg viewBox="0 0 52 32"><path d="M4 8Q18 1 24 16L27 21Q33 33 46 25Q55 7 36 6Q27 7 21 22Q14 33 5 24Q0 14 4 8Z" stroke="currentColor" stroke-width="3.8" fill="none" stroke-linejoin="round"/></svg><strong>灵镜</strong><small>体验台</small></div>
+<nav id="modes"><button data-mode="mahjong"><svg><use href="#mjico"/></svg>麻将</button><button data-mode="blackjack"><svg><use href="#bjico"/></svg>21点</button><button data-mode="dice" class="active"><svg><use href="#die"/></svg>三骰</button><button data-mode="pitch"><svg><use href="#pitchico"/></svg>路演</button><button data-mode="diff"><svg><use href="#scan"/></svg>找变化</button><button data-mode="steps"><svg><use href="#backstep"/></svg>装回去</button><button data-mode="quote"><svg><use href="#check"/></svg>核报价</button><button data-mode="ear"><svg><use href="#sound"/></svg>听提示</button><button data-mode="prompt"><svg><use href="#script"/></svg>提词</button><button data-mode="clock"><svg><use href="#timer"/></svg>计时</button><button data-mode="ask"><svg><use href="#ai"/></svg>问答</button></nav><button id="showlens"><svg><use href="#glass"/></svg>镜片预览</button></header>
+<main>
+<section id="diceview" class="page">
+ <div class="stage">
+ <div id="model"></div>
+ <div class="vignette"></div>
+ <div class="tag"><span><i></i><b id="source">模拟桌面</b></span><span id="stamp"></span></div>
+ <div class="overlay"><p id="hName"></p><h1 id="hMain"></h1><p id="hNote"></p></div>
+ <div class="action"><button id="shake"><svg><use href="#shaker"/></svg>摇一盅</button><button id="peek" class="primary">揭开最后一颗</button><button id="shot" aria-label="相机读点"><svg><use href="#cam"/></svg>相机读点</button></div>
+ </div>
+ <aside>
+ <div class="heading"><h2>三骰概率</h2><button class="link" id="reset">全部未知</button></div>
+ <p class="muted" id="descr">点选已知点数，问号代表被遮挡的骰子。</p>
+ <div id="pickers"></div>
+ <section class="stats"><div id="stats"></div><div class="meter"></div></section>
+ <section class="distribution"><div class="heading"><h3>总点数分布</h3><small id="comb"></small></div>
+ <div id="bars"></div>
+ <p id="probability"></p></section>
+ <details><summary>查看规则与验证</summary><p>三颗独立公平六面骰，未知点数各有六种可能。三颗同号先算围骰，其他情况 4–10 为小，11–17 为大。分布图含围骰。百分比四舍五入。</p><p>盅内点数由本机随机产生，摇动效果不参与计算。相机只分析已露出的骰面，无法看穿骰盅。镜片预览为排版模拟。</p><p id="vscore"></p></details>
+ </aside>
+ </section>
+ <section id="lab" hidden></section> <section id="extra" class="page" hidden>
+  <div class="stage quiet"><div class="vignette"></div><div class="tag"><span><i></i><b id="feature"></b></span><span>镜片排版模拟</span></div><div id="viewer"></div></div>
+  <aside id="promptview" hidden><h2>随身提词</h2><p>每行一句。长句会自动换页，可以手动翻页或按节奏播放。</p>
+  <textarea id="copy" rows="7" maxlength="8000">如果把 AI 放进眼镜，会怎样？
+我想让它看见桌上的三颗骰子。
+看见几颗，就只算已知的点数。
+看不见的部分，留给概率。</textarea>
+  <label>每页停留 <b id="tempo">4 秒</b></label><input id="speed" type="range" min="2" max="12" value="4">
+  <div class="row"><button id="prev">上一页</button><button id="go" class="primary">自动播放</button><button id="next">下一页</button></div></aside>
+  <aside id="clockview" hidden><h2>倒计时</h2><p>设置演讲、泡茶或专注时长，结束后镜片会显示提醒。</p>
+  <div class="row clockinput"><label>分<input id="mins" type="number" min="0" max="99" value="3"></label><label>秒<input id="secs" type="number" min="0" max="59" value="0"></label></div>
+  <div class="row presets"><button data-time="30">30 秒</button><button data-time="180">3 分钟</button><button data-time="1500">25 分钟</button></div>
+  <div class="row"><button id="start" class="primary">开始</button><button id="stop">重设</button></div></aside>
+  <aside id="askview" hidden><h2>随身问答</h2><p id="backend"></p>
+  <div id="qas"></div>
+  <form id="askform"><textarea rows="3" id="question" placeholder="输入算式，例如 128 × 3 + 20" maxlength="400"></textarea><button id="send" class="primary">显示答案</button></form>
+  <p id="aclue"></p></aside>
+ </section>
+ <footer><span id="tips">先试着摇一盅，再逐颗揭开。每露出一颗，概率就会更新。</span><span id="connection">本机运行 · 无需登录</span></footer>
+</main>
+<dialog id="camera"><div class="heading"><h2>相机读点</h2><button class="exit" aria-label="关闭相机" id="leave"><svg><use href="#close"/></svg></button></div>
+<p>用白色深点骰子，分开放在深色桌面上，从正上方拍摄。图像只在本机处理。</p>
+<div id="screen"><video playsinline autoplay muted hidden></video><canvas id="cap" width="640" height="480"></canvas></div>
+<strong id="camstatus" role="status">先试试示例图，或选择相机和照片。</strong><div class="row"><button id="testpic">示例图</button><button id="browse">选照片</button><input type="file" id="file" accept="image/*" hidden><button id="open">开相机</button></div><button class="primary" id="confirm" disabled>核对后使用读数</button></dialog>
+<dialog id="lens"><div id="optic"></div><div class="low"><button id="step">下一步</button><button id="quit">退出预览</button></div></dialog>
+<script>/*THREE*/</script><script>/*VISION*/</script><script>/*MATH*/</script><script>/*SCENE*/</script><script>/*LOGIC*/</script></body></html>
+
