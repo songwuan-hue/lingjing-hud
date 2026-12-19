@@ -1,0 +1,8 @@
+read_verilog dice3_counts.v
+synth -top dice3_counts -noabc
+flatten
+dffunmap
+aigmap
+check -assert
+stat
+write_aiger -ascii -symbols dice3_counts.aag
