@@ -1,0 +1,28 @@
+灵镜本机转写模块 · 可选依赖来源。公开源码不包含二进制库或模型。
+
+离线推理文件
+recognize.py，lib/vosk 下四个原生 DLL，vosk-model-small-cn-0.22 下全部文件，以及本授权目录。
+适配 64 位 Windows 和 Python 3.12。离线推理阶段只使用标准库及另行取得的库和模型，不联网、不采集音频。
+接口为 Engine().transcribe(pcm)。pcm 为单声道 16000 Hz 的 16 位有符号小端 PCM 字节，不含 WAV 文件头。
+
+Vosk API 0.3.45
+来源 https://pypi.org/project/vosk/0.3.45/
+安装包 vosk-0.3.45-py3-none-win_amd64.whl（未改动原生 DLL）
+项目 https://github.com/alphacep/vosk-api
+许可 https://github.com/alphacep/vosk-api/blob/master/COPYING
+随附 VOSK-LICENSE.txt 为 Apache License 2.0 全文。
+
+Vosk 中文轻量模型 vosk-model-small-cn-0.22
+官方型号及授权表 https://alphacephei.com/vosk/models
+官方压缩包 https://alphacephei.com/vosk/models/vosk-model-small-cn-0.22.zip
+授权 Apache License 2.0，见 VOSK-LICENSE.txt。
+本次下载原始压缩包的 SHA-256 值为 3af8b0e7e0f835ae9d414ce5df580237a3cfb08d586c9fbbb0f7ff29ad5b14ba。
+
+Windows 运行库随上述 wheel 提供，包括 libgcc_s_seh-1.dll、libstdc++-6.dll 及 libwinpthread-1.dll。
+GCC 项目许可及运行库例外见 GCC-GPL3.txt 和 GCC-RUNTIME-EXCEPTION.txt。
+https://github.com/gcc-mirror/gcc/blob/master/COPYING3
+https://github.com/gcc-mirror/gcc/blob/master/COPYING.RUNTIME
+winpthreads 授权见 winpthreads-COPYING.txt。
+https://github.com/mingw-w64/mingw-w64/blob/master/mingw-w64-libraries/winpthreads/COPYING
+
+识别存在误差。付款与退款、数字和同音词请逐一复核。
