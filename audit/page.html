@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>灵镜 · 投前核验</title>
+<style>/*FONTS*/
+/*CSS*/</style>
+</head>
+<body>
+<header><div class="container head">
+ <div class="identity"><svg viewBox="0 0 76 38" width="42" height="23" aria-hidden="true"><path d="M38 19C19-8 3 0 3 19C3 38 19 46 38 19C57-8 73 0 73 19C73 38 57 46 38 19Z" fill="none" stroke="currentColor" stroke-width="5"/></svg><b>灵镜</b><span>投前核验</span></div>
+ <div class="tools">
+  <button id="privacy" aria-pressed="false">显示金额</button>
+  <button id="reset" hidden>还原示例</button>
+  <button id="load" class="primary">导入 JSON</button>
+  <input id="upload" type="file" accept=".json,application/json" hidden>
+ </div>
+</div></header>
+<main class="container">
+ <div class="project"><div><h1 id="name"></h1><span id="product"></span></div>
+ <div class="date"><span id="mode"></span><span id="asof"></span></div></div>
+ <nav aria-label="项目资料" id="nav"></nav>
+ <div role="alert" id="error" hidden></div>
+ <div id="main" aria-live="polite"></div>
+ <details id="about"><summary>核验口径与使用说明</summary>
+ <div class="about">
+ <p>签约客户按有效正式合同中的客户编号去重，意向不算签约。材料中的「打款」包含后来退款的客户。近三个月内，客户回款减退款大于零才算净付费。净付费率以截止日签约客户为分母，无法反映留存或续费。</p>
+ <p>资金表只含客户收款、对应退款和其他经营支出。按最近三个完整月的平均经营净流出静态估算可支撑月份，假设后续支出水平不变且没有额外融资。账面可用余额为输入值，尚未向银行核实。</p>
+ <p>演示规则为签约数或打款数与材料不符、存在全额退款客户，或现金支撑不足六个月，任一触发即暂缓。规则仅供核查，不能代替投资判断。未验证合同真伪，不计算项目成功概率。</p>
+ <p>导入一份与样例格式相同、大小不超过 4 MB 的 UTF-8 JSON 文件。仅在本页内存处理，刷新恢复虚构案例。请先脱敏。金额开关只改变显示，导出输入文件会包含全部数据。</p>
+ <button id="export">保存当前输入 JSON</button>
+ </div></details>
+</main>
+<footer class="container"><span>灵镜 · 仅在本机计算</span><span>规则演示，不构成投资建议</span></footer>
+<script type="application/json" id="demo">/*DATA*/</script>
+<script>/*CORE*/</script>
+<script>/*UI*/</script>
+<!--
+/*LICENSE*/
+-->
+</body>
+</html>

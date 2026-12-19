@@ -1,0 +1,676 @@
+{
+  "deck": {
+    "project": "岚序科技",
+    "product": "面向零售门店的智能盘点 SaaS",
+    "signed": 100,
+    "paid": 3,
+    "currency": "CNY",
+    "asOf": "2026-09-30"
+  },
+  "contracts": [
+    {
+      "id": "HT-001",
+      "client": "KH-001",
+      "type": "contract",
+      "date": "2026-07-01"
+    },
+    {
+      "id": "HT-002",
+      "client": "KH-002",
+      "type": "contract",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "HT-003",
+      "client": "KH-003",
+      "type": "contract",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "HT-004",
+      "client": "KH-004",
+      "type": "contract",
+      "date": "2026-07-04"
+    },
+    {
+      "id": "HT-005",
+      "client": "KH-005",
+      "type": "contract",
+      "date": "2026-07-05"
+    },
+    {
+      "id": "HT-006",
+      "client": "KH-006",
+      "type": "contract",
+      "date": "2026-07-06"
+    },
+    {
+      "id": "HT-007",
+      "client": "KH-007",
+      "type": "contract",
+      "date": "2026-07-07"
+    },
+    {
+      "id": "HT-008",
+      "client": "KH-008",
+      "type": "contract",
+      "date": "2026-07-08"
+    },
+    {
+      "id": "HT-009",
+      "client": "KH-009",
+      "type": "contract",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "HT-010",
+      "client": "KH-010",
+      "type": "contract",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "HT-011",
+      "client": "KH-011",
+      "type": "contract",
+      "date": "2026-07-11"
+    },
+    {
+      "id": "HT-012",
+      "client": "KH-012",
+      "type": "contract",
+      "date": "2026-07-12"
+    },
+    {
+      "id": "HT-013",
+      "client": "KH-013",
+      "type": "contract",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "HT-014",
+      "client": "KH-014",
+      "type": "contract",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "HT-015",
+      "client": "KH-015",
+      "type": "contract",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "HT-016",
+      "client": "KH-016",
+      "type": "contract",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "HT-017",
+      "client": "KH-017",
+      "type": "contract",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "HT-018",
+      "client": "KH-018",
+      "type": "contract",
+      "date": "2026-07-18"
+    },
+    {
+      "id": "HT-019",
+      "client": "KH-019",
+      "type": "contract",
+      "date": "2026-07-19"
+    },
+    {
+      "id": "HT-020",
+      "client": "KH-020",
+      "type": "contract",
+      "date": "2026-07-20"
+    },
+    {
+      "id": "HT-021",
+      "client": "KH-021",
+      "type": "contract",
+      "date": "2026-07-21"
+    },
+    {
+      "id": "HT-022",
+      "client": "KH-022",
+      "type": "contract",
+      "date": "2026-07-22"
+    },
+    {
+      "id": "HT-023",
+      "client": "KH-023",
+      "type": "contract",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "HT-024",
+      "client": "KH-024",
+      "type": "contract",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "HT-025",
+      "client": "KH-025",
+      "type": "contract",
+      "date": "2026-07-25"
+    },
+    {
+      "id": "HT-026",
+      "client": "KH-026",
+      "type": "contract",
+      "date": "2026-07-26"
+    },
+    {
+      "id": "HT-027",
+      "client": "KH-027",
+      "type": "contract",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "HT-028",
+      "client": "KH-028",
+      "type": "contract",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "HT-029",
+      "client": "KH-029",
+      "type": "contract",
+      "date": "2026-08-01"
+    },
+    {
+      "id": "HT-030",
+      "client": "KH-030",
+      "type": "contract",
+      "date": "2026-08-02"
+    },
+    {
+      "id": "HT-031",
+      "client": "KH-031",
+      "type": "contract",
+      "date": "2026-08-03"
+    },
+    {
+      "id": "HT-032",
+      "client": "KH-032",
+      "type": "contract",
+      "date": "2026-08-04"
+    },
+    {
+      "id": "HT-033",
+      "client": "KH-033",
+      "type": "contract",
+      "date": "2026-08-05"
+    },
+    {
+      "id": "HT-034",
+      "client": "KH-034",
+      "type": "contract",
+      "date": "2026-08-06"
+    },
+    {
+      "id": "HT-035",
+      "client": "KH-035",
+      "type": "contract",
+      "date": "2026-08-07"
+    },
+    {
+      "id": "HT-036",
+      "client": "KH-036",
+      "type": "contract",
+      "date": "2026-08-08"
+    },
+    {
+      "id": "HT-037",
+      "client": "KH-037",
+      "type": "contract",
+      "date": "2026-08-09"
+    },
+    {
+      "id": "HT-038",
+      "client": "KH-038",
+      "type": "contract",
+      "date": "2026-08-10"
+    },
+    {
+      "id": "HT-039",
+      "client": "KH-039",
+      "type": "contract",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "HT-040",
+      "client": "KH-040",
+      "type": "contract",
+      "date": "2026-08-12"
+    },
+    {
+      "id": "HT-041",
+      "client": "KH-041",
+      "type": "contract",
+      "date": "2026-08-13"
+    },
+    {
+      "id": "HT-042",
+      "client": "KH-042",
+      "type": "contract",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "HT-043",
+      "client": "KH-043",
+      "type": "contract",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "HT-044",
+      "client": "KH-044",
+      "type": "contract",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "HT-045",
+      "client": "KH-045",
+      "type": "contract",
+      "date": "2026-08-17"
+    },
+    {
+      "id": "HT-046",
+      "client": "KH-046",
+      "type": "contract",
+      "date": "2026-08-18"
+    },
+    {
+      "id": "HT-047",
+      "client": "KH-047",
+      "type": "contract",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "HT-048",
+      "client": "KH-048",
+      "type": "contract",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "HT-049",
+      "client": "KH-049",
+      "type": "contract",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "HT-050",
+      "client": "KH-050",
+      "type": "contract",
+      "date": "2026-08-22"
+    },
+    {
+      "id": "HT-051",
+      "client": "KH-051",
+      "type": "contract",
+      "date": "2026-08-23"
+    },
+    {
+      "id": "HT-052",
+      "client": "KH-052",
+      "type": "contract",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "HT-053",
+      "client": "KH-053",
+      "type": "contract",
+      "date": "2026-08-25"
+    },
+    {
+      "id": "HT-054",
+      "client": "KH-054",
+      "type": "contract",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "HT-055",
+      "client": "KH-055",
+      "type": "contract",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "HT-056",
+      "client": "KH-056",
+      "type": "contract",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "HT-057",
+      "client": "KH-057",
+      "type": "contract",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "HT-058",
+      "client": "KH-058",
+      "type": "contract",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "HT-059",
+      "client": "KH-059",
+      "type": "contract",
+      "date": "2026-09-03"
+    },
+    {
+      "id": "HT-060",
+      "client": "KH-060",
+      "type": "contract",
+      "date": "2026-09-04"
+    },
+    {
+      "id": "HT-061",
+      "client": "KH-061",
+      "type": "contract",
+      "date": "2026-09-05"
+    },
+    {
+      "id": "HT-062",
+      "client": "KH-062",
+      "type": "contract",
+      "date": "2026-09-06"
+    },
+    {
+      "id": "HT-063",
+      "client": "KH-063",
+      "type": "contract",
+      "date": "2026-09-07"
+    },
+    {
+      "id": "HT-064",
+      "client": "KH-064",
+      "type": "contract",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "HT-065",
+      "client": "KH-065",
+      "type": "contract",
+      "date": "2026-09-09"
+    },
+    {
+      "id": "HT-066",
+      "client": "KH-066",
+      "type": "contract",
+      "date": "2026-09-10"
+    },
+    {
+      "id": "HT-067",
+      "client": "KH-067",
+      "type": "contract",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "HT-068",
+      "client": "KH-068",
+      "type": "contract",
+      "date": "2026-09-12"
+    },
+    {
+      "id": "HT-069",
+      "client": "KH-069",
+      "type": "contract",
+      "date": "2026-09-13"
+    },
+    {
+      "id": "HT-070",
+      "client": "KH-070",
+      "type": "contract",
+      "date": "2026-09-14"
+    },
+    {
+      "id": "HT-071",
+      "client": "KH-071",
+      "type": "contract",
+      "date": "2026-09-15"
+    },
+    {
+      "id": "HT-072",
+      "client": "KH-072",
+      "type": "contract",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "HT-073",
+      "client": "KH-073",
+      "type": "contract",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "HT-074",
+      "client": "KH-074",
+      "type": "contract",
+      "date": "2026-09-18"
+    },
+    {
+      "id": "HT-075",
+      "client": "KH-075",
+      "type": "contract",
+      "date": "2026-09-19"
+    },
+    {
+      "id": "HT-076",
+      "client": "KH-076",
+      "type": "contract",
+      "date": "2026-09-20"
+    },
+    {
+      "id": "HT-077",
+      "client": "KH-077",
+      "type": "contract",
+      "date": "2026-09-21"
+    },
+    {
+      "id": "HT-078",
+      "client": "KH-078",
+      "type": "contract",
+      "date": "2026-09-22"
+    },
+    {
+      "id": "HT-079",
+      "client": "KH-079",
+      "type": "contract",
+      "date": "2026-09-23"
+    },
+    {
+      "id": "HT-080",
+      "client": "KH-080",
+      "type": "contract",
+      "date": "2026-09-24"
+    },
+    {
+      "id": "QD-001",
+      "client": "KH-061",
+      "type": "intent",
+      "date": "2026-07-01"
+    },
+    {
+      "id": "QD-002",
+      "client": "KH-062",
+      "type": "intent",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "QD-003",
+      "client": "KH-063",
+      "type": "intent",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "QD-004",
+      "client": "KH-064",
+      "type": "intent",
+      "date": "2026-07-04"
+    },
+    {
+      "id": "QD-005",
+      "client": "KH-065",
+      "type": "intent",
+      "date": "2026-07-05"
+    },
+    {
+      "id": "QD-006",
+      "client": "KH-066",
+      "type": "intent",
+      "date": "2026-07-06"
+    },
+    {
+      "id": "QD-007",
+      "client": "KH-067",
+      "type": "intent",
+      "date": "2026-07-07"
+    },
+    {
+      "id": "QD-008",
+      "client": "KH-068",
+      "type": "intent",
+      "date": "2026-07-08"
+    },
+    {
+      "id": "QD-009",
+      "client": "KH-069",
+      "type": "intent",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "QD-010",
+      "client": "KH-070",
+      "type": "intent",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "QD-011",
+      "client": "KH-071",
+      "type": "intent",
+      "date": "2026-07-11"
+    },
+    {
+      "id": "QD-012",
+      "client": "KH-072",
+      "type": "intent",
+      "date": "2026-07-12"
+    },
+    {
+      "id": "QD-013",
+      "client": "KH-073",
+      "type": "intent",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "QD-014",
+      "client": "KH-074",
+      "type": "intent",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "QD-015",
+      "client": "KH-075",
+      "type": "intent",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "QD-016",
+      "client": "KH-076",
+      "type": "intent",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "QD-017",
+      "client": "KH-077",
+      "type": "intent",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "QD-018",
+      "client": "KH-078",
+      "type": "intent",
+      "date": "2026-07-18"
+    },
+    {
+      "id": "QD-019",
+      "client": "KH-079",
+      "type": "intent",
+      "date": "2026-07-19"
+    },
+    {
+      "id": "QD-020",
+      "client": "KH-080",
+      "type": "intent",
+      "date": "2026-07-20"
+    }
+  ],
+  "payments": [
+    {
+      "id": "SK-001",
+      "date": "2026-07-15",
+      "client": "KH-003",
+      "contract": "HT-003",
+      "kind": "receipt",
+      "amount": 12000,
+      "original": ""
+    },
+    {
+      "id": "SK-002",
+      "date": "2026-08-08",
+      "client": "KH-024",
+      "contract": "HT-024",
+      "kind": "receipt",
+      "amount": 12000,
+      "original": ""
+    },
+    {
+      "id": "SK-003",
+      "date": "2026-08-16",
+      "client": "KH-037",
+      "contract": "HT-037",
+      "kind": "receipt",
+      "amount": 12000,
+      "original": ""
+    },
+    {
+      "id": "TK-001",
+      "date": "2026-09-13",
+      "client": "KH-037",
+      "contract": "HT-037",
+      "kind": "refund",
+      "amount": 12000,
+      "original": "SK-003"
+    }
+  ],
+  "cashflow": [
+    {
+      "month": "2026-07",
+      "opening": 1800000,
+      "receipts": 12000,
+      "refunds": 0,
+      "expenses": 292000,
+      "closing": 1520000
+    },
+    {
+      "month": "2026-08",
+      "opening": 1520000,
+      "receipts": 24000,
+      "refunds": 0,
+      "expenses": 324000,
+      "closing": 1220000
+    },
+    {
+      "month": "2026-09",
+      "opening": 1220000,
+      "receipts": 0,
+      "refunds": 12000,
+      "expenses": 308000,
+      "closing": 900000
+    }
+  ]
+}

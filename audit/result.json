@@ -1,0 +1,87 @@
+{
+  "project": "岚序科技",
+  "product": "面向零售门店的智能盘点 SaaS",
+  "asOf": "2026-09-30",
+  "claimedSigned": 100,
+  "claimedPaid": 3,
+  "signed": 80,
+  "paid": 3,
+  "contracts": 80,
+  "duplicateContracts": 0,
+  "intents": 20,
+  "repeatedIntents": 20,
+  "repeatedIds": [
+    "QD-001",
+    "QD-002",
+    "QD-003",
+    "QD-004",
+    "QD-005",
+    "QD-006",
+    "QD-007",
+    "QD-008",
+    "QD-009",
+    "QD-010",
+    "QD-011",
+    "QD-012",
+    "QD-013",
+    "QD-014",
+    "QD-015",
+    "QD-016",
+    "QD-017",
+    "QD-018",
+    "QD-019",
+    "QD-020"
+  ],
+  "refunded": 1,
+  "netPaid": 2,
+  "netPaidRate": 0.025,
+  "retained": [
+    "KH-003",
+    "KH-024"
+  ],
+  "returned": [
+    "KH-037"
+  ],
+  "flow": [
+    {
+      "month": "2026-07",
+      "opening": 1800000,
+      "receipts": 12000,
+      "refunds": 0,
+      "expenses": 292000,
+      "closing": 1520000,
+      "outflow": 280000
+    },
+    {
+      "month": "2026-08",
+      "opening": 1520000,
+      "receipts": 24000,
+      "refunds": 0,
+      "expenses": 324000,
+      "closing": 1220000,
+      "outflow": 300000
+    },
+    {
+      "month": "2026-09",
+      "opening": 1220000,
+      "receipts": 0,
+      "refunds": 12000,
+      "expenses": 308000,
+      "closing": 900000,
+      "outflow": 320000
+    }
+  ],
+  "burn": 300000,
+  "cash": 900000,
+  "runway": 3,
+  "decision": "暂缓投资",
+  "flags": [
+    "签约客户数不符",
+    "存在全额退款客户",
+    "现金支撑不足六个月"
+  ],
+  "questions": [
+    "这 20 条渠道意向为何计入签约？退款后，能出示 2 家客户的净回款凭证吗？",
+    "下一笔钱从哪里来，最晚何时到账？"
+  ]
+}
