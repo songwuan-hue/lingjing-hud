@@ -1,0 +1,62 @@
+{
+  "unseen": 76,
+  "pool": 72,
+  "wall": 46,
+  "draws": 3,
+  "patterns": 2229,
+  "total": 35963,
+  "all": 1282975,
+  "choices": [
+    {
+      "discard": 13,
+      "waits": [
+        {
+          "id": 11,
+          "left": 0
+        },
+        {
+          "id": 14,
+          "left": 1
+        }
+      ],
+      "unseenWinning": 1,
+      "losing": 871,
+      "safe": 35092,
+      "fire": 0.02421933654033312,
+      "distribution": {
+        "0": 1048,
+        "1": 34044
+      },
+      "favourable": 84599340,
+      "drawTotal": 2092886880,
+      "self": 0.04042231847714579
+    },
+    {
+      "discard": 12,
+      "waits": [
+        {
+          "id": 13,
+          "left": 2
+        },
+        {
+          "id": 23,
+          "left": 2
+        }
+      ],
+      "unseenWinning": 4,
+      "losing": 116,
+      "safe": 35847,
+      "fire": 0.003225537357840002,
+      "distribution": {
+        "0": 1,
+        "1": 28,
+        "2": 666,
+        "3": 6196,
+        "4": 28956
+      },
+      "favourable": 324006140,
+      "drawTotal": 2137915080,
+      "self": 0.15155239000419043
+    }
+  ]
+}
