@@ -1,0 +1,19 @@
+{
+  "name": "lingjing-multi",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=iife --minify --target=safari15 --outfile=web/app.js",
+    "test": "node src/test.js",
+    "package": "npm run test && npm run build && evenhub pack app.json web --sdk-ver 0.0.16 -o Lingjing-G2-0.4.0.ehpk",
+    "test:browser": "node browser.cjs"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "0.0.16"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "@evenrealities/pretext": "0.1.4"
+  }
+}

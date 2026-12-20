@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; font-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>灵镜 · 随身工具</title><meta name="theme-color" content="#0f1314"><link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script></head>
+<body><main>
+<header><svg viewBox="0 0 52 32" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8Q18 1 24 16L27 21Q33 33 46 25Q55 7 36 6Q27 7 21 22Q14 33 5 24Q0 14 4 8Z"/></svg><h1>灵镜</h1>
+<button id="sync" aria-label="重新同步镜片"><span id="status" role="status">本机预览</span> ↻</button></header>
+<nav id="mainNav" aria-label="工具">
+ <button data-tab="pitch" aria-pressed="true">看项目</button><button data-tab="quote">谈单核对</button><button data-tab="steps">装回去</button><button data-tab="prompt">随身提词</button>
+ <button data-tab="mjDeck">麻将</button><button data-tab="bjDeck">21 点</button><button data-tab="dice">三骰概率</button>
+</nav>
+<details class="screen"><summary><span>镜片文字</span><span id="brief"></span></summary><div class="glassPanel"><pre id="lens" aria-live="polite"></pre>
+ <div class="pageActions"><button id="tapPrev" type="button" hidden>上一条</button><button type="button" id="tapPage" title="只切换提示文字" hidden>切换提示</button></div>
+</div></details>
+<div id="apps">
+  <section id="pitch"></section>
+  <section id="mjDeck" hidden></section>
+  <section id="bjDeck" hidden></section>
+  <section id="quote" hidden></section>
+  <section id="steps" hidden>
+    <div class="box"><div class="heading"><h2>装回去</h2><button class="thin" id="example">示例</button></div><p id="help"></p>
+    <div id="record"><label>部件名<input id="part" maxlength="44" placeholder="例如镜头盖"></label>
+    <div class="recordrow"><label>收纳位置<input id="bin" maxlength="44" placeholder="例如左侧软格"></label>
+    <label>数量<input id="qty" type="number" inputmode="numeric" value="1" min="1" max="999"></label></div>
+    <button id="add">记下这一步</button></div>
+    <div id="rows"></div><div id="msg" role="status"></div><div class="actions"><button id="fresh"></button><button id="reverse" class="primary"></button></div>
+    <div id="confirm" hidden><p>清空现有记录并开始新的一组？</p><div class="actions"><button id="no">取消</button><button id="yes">确认替换</button></div></div>
+    </div>
+  </section>
+  <section id="dice" hidden>
+    <div class="box"><div class="heading"><h2>三骰概率</h2><button class="thin" id="clear">重置</button></div>
+    <p>每行选一枚骰子，未知选「?」。</p><div id="choices"></div><div class="groups" id="shares"></div>
+    <strong id="modes"></strong><p>按公平独立骰子计算。三枚相同优先计为围骰，其余和值 4 至 10 为小，11 至 17 为大。概率不能预测未知点数。</p><button id="flip">镜片看规则</button></div>
+  </section>
+  <section id="prompt" hidden>
+    <div class="box"><div class="heading"><h2>随身提词</h2><button class="thin" id="erase">清空</button></div>
+    <p>每行一条提示，长句会自动拆页。轻触镜腿或用手机切换。</p>
+    <label>讲稿<textarea id="script" maxlength="12000" rows="6" spellcheck="false">欢迎大家来到今天的分享。
+先看一组真实的数字。
+然后，聊聊这些变化意味着什么。
+感谢大家，我们进入提问环节。</textarea></label>
+    <div class="prompt"><small id="pos"></small><strong id="speech"></strong></div>
+    <div class="actions"><button id="back">上一条</button><button id="next" class="primary">下一条</button></div></div>
+  </section>
+</div>
+<footer>镜片轻触翻页。牌局仅供练习，出牌请在手机上确认。刷新或关闭会清空输入。</footer>
+</main></body></html>
